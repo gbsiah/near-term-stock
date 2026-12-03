@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T17:26:05.342Z",
-  "dataDate": "2026-12-02",
+  "generatedAt": "2026-12-03T21:31:59.259Z",
+  "dataDate": "2026-12-03",
   "horizon": "1–5 trading days",
   "universe": "59 pre-screened liquid U.S. listings; $2–$120 price; 20-day average volume of at least 500,000 shares",
   "methodology": "Availability-adjusted skill screen: price momentum 30%, sector support 20%, technical trend 15%, volume/positioning 10%, expectation room 10%, downside risk 10%, liquidity 5%.",
@@ -8,243 +8,243 @@
   "results": [
     {
       "rank": 1,
+      "company": "Cisco Systems",
+      "ticker": "CSCO",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "sector": "Technology",
+      "currentPrice": 109.06,
+      "dataDate": "2026-12-03",
+      "entryReferenceZone": [
+        108.03,
+        110.09
+      ],
+      "targetRange": [
+        101.57,
+        117.5
+      ],
+      "weightedTarget": 110.57,
+      "impliedReturn": 1.4,
+      "setup": "Strong bullish setup",
+      "risk": "Elevated",
+      "confidence": "Medium",
+      "score": 1.11,
+      "metrics": {
+        "fiveDayMomentum": 15.8,
+        "twentyDayMomentum": 5.3,
+        "sixtyDayMomentum": -0.3,
+        "rsi14": 59,
+        "averageVolume": 23821454,
+        "volumeTrend": 43
+      },
+      "scenarios": [
+        {
+          "name": "Bear",
+          "probability": 25,
+          "target": 101.57,
+          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
+        },
+        {
+          "name": "Base",
+          "probability": 50,
+          "target": 111.6,
+          "logic": "Recent momentum and sector direction persist without a material expectation shock."
+        },
+        {
+          "name": "Bull",
+          "probability": 25,
+          "target": 117.5,
+          "logic": "Relative strength holds and price extends about one volatility band higher."
+        }
+      ],
+      "drivers": [
+        "Positive 20-day price momentum of 5.3%.",
+        "Rising 20-day volume versus the prior month (43%).",
+        "Technology peer momentum is supportive."
+      ],
+      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
+      "invalidation": "Failure to hold the $101.57 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/CSCO"
+    },
+    {
+      "rank": 2,
+      "company": "PG&E",
+      "ticker": "PCG",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "sector": "Utilities",
+      "currentPrice": 14.64,
+      "dataDate": "2026-12-03",
+      "entryReferenceZone": [
+        14.59,
+        14.69
+      ],
+      "targetRange": [
+        14.28,
+        15.04
+      ],
+      "weightedTarget": 14.7,
+      "impliedReturn": 0.4,
+      "setup": "Moderately positive",
+      "risk": "Balanced",
+      "confidence": "Medium",
+      "score": 0.91,
+      "metrics": {
+        "fiveDayMomentum": 2.7,
+        "twentyDayMomentum": 9.3,
+        "sixtyDayMomentum": 3.2,
+        "rsi14": 84,
+        "averageVolume": 24831126,
+        "volumeTrend": -24
+      },
+      "scenarios": [
+        {
+          "name": "Bear",
+          "probability": 25,
+          "target": 14.28,
+          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
+        },
+        {
+          "name": "Base",
+          "probability": 50,
+          "target": 14.74,
+          "logic": "Recent momentum and sector direction persist without a material expectation shock."
+        },
+        {
+          "name": "Bull",
+          "probability": 25,
+          "target": 15.04,
+          "logic": "Relative strength holds and price extends about one volatility band higher."
+        }
+      ],
+      "drivers": [
+        "Positive 20-day price momentum of 9.3%.",
+        "Cooling 20-day volume versus the prior month (-24%).",
+        "Utilities peer momentum is supportive."
+      ],
+      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
+      "invalidation": "Failure to hold the $14.28 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/PCG"
+    },
+    {
+      "rank": 3,
       "company": "AT&T",
       "ticker": "T",
       "exchange": "NYSE",
       "currency": "USD",
       "sector": "Communication Services",
-      "currentPrice": 23.06,
-      "dataDate": "2026-12-02",
+      "currentPrice": 22.89,
+      "dataDate": "2026-12-03",
       "entryReferenceZone": [
-        22.99,
-        23.12
+        22.83,
+        22.95
       ],
       "targetRange": [
-        22.59,
-        23.56
+        22.43,
+        23.38
       ],
-      "weightedTarget": 23.13,
-      "impliedReturn": 0.3,
+      "weightedTarget": 22.93,
+      "impliedReturn": 0.2,
       "setup": "Moderately positive",
       "risk": "Balanced",
       "confidence": "Medium",
-      "score": 0.85,
+      "score": 0.48,
       "metrics": {
-        "fiveDayMomentum": 0.8,
-        "twentyDayMomentum": 7.8,
-        "sixtyDayMomentum": -9.9,
-        "rsi14": 64,
-        "averageVolume": 42222984,
+        "fiveDayMomentum": -0.3,
+        "twentyDayMomentum": 4.9,
+        "sixtyDayMomentum": -9,
+        "rsi14": 62,
+        "averageVolume": 42941396,
         "volumeTrend": -27
       },
       "scenarios": [
         {
           "name": "Bear",
           "probability": 25,
-          "target": 22.59,
+          "target": 22.43,
           "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
         },
         {
           "name": "Base",
           "probability": 50,
-          "target": 23.17,
+          "target": 22.96,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
           "name": "Bull",
           "probability": 25,
-          "target": 23.56,
+          "target": 23.38,
           "logic": "Relative strength holds and price extends about one volatility band higher."
         }
       ],
       "drivers": [
-        "Positive 20-day price momentum of 7.8%.",
+        "Positive 20-day price momentum of 4.9%.",
         "Cooling 20-day volume versus the prior month (-27%).",
         "Communication Services peer momentum is supportive."
       ],
       "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $22.59 bear-case level would invalidate the near-term range.",
+      "invalidation": "Failure to hold the $22.43 bear-case level would invalidate the near-term range.",
       "sourceUrl": "https://finance.yahoo.com/quote/T"
     },
     {
-      "rank": 2,
-      "company": "Snap",
-      "ticker": "SNAP",
-      "exchange": "NYSE",
+      "rank": 4,
+      "company": "Intel",
+      "ticker": "INTC",
+      "exchange": "NASDAQ",
       "currency": "USD",
-      "sector": "Communication Services",
-      "currentPrice": 5.86,
-      "dataDate": "2026-12-02",
+      "sector": "Technology",
+      "currentPrice": 63.06,
+      "dataDate": "2026-12-03",
       "entryReferenceZone": [
-        5.77,
-        5.94
+        62.07,
+        64.05
       ],
       "targetRange": [
-        5.22,
-        6.57
+        55.85,
+        71.05
       ],
-      "weightedTarget": 5.97,
+      "weightedTarget": 64.29,
       "impliedReturn": 2,
-      "setup": "Strong bullish setup",
+      "setup": "Moderately positive",
       "risk": "High",
       "confidence": "Low",
-      "score": 1.04,
+      "score": 0.94,
       "metrics": {
-        "fiveDayMomentum": 19.7,
-        "twentyDayMomentum": 4.7,
-        "sixtyDayMomentum": 7.8,
-        "rsi14": 58,
-        "averageVolume": 45931360,
-        "volumeTrend": 13
+        "fiveDayMomentum": 15.8,
+        "twentyDayMomentum": 8.2,
+        "sixtyDayMomentum": -40.6,
+        "rsi14": 52,
+        "averageVolume": 128494347,
+        "volumeTrend": -2
       },
       "scenarios": [
         {
           "name": "Bear",
           "probability": 25,
-          "target": 5.22,
+          "target": 55.85,
           "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
         },
         {
           "name": "Base",
           "probability": 50,
-          "target": 6.06,
+          "target": 65.13,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
           "name": "Bull",
           "probability": 25,
-          "target": 6.57,
+          "target": 71.05,
           "logic": "Relative strength holds and price extends about one volatility band higher."
         }
       ],
       "drivers": [
-        "Positive 20-day price momentum of 4.7%.",
-        "Rising 20-day volume versus the prior month (13%).",
-        "Communication Services peer momentum is supportive."
+        "Positive 20-day price momentum of 8.2%.",
+        "Cooling 20-day volume versus the prior month (-2%).",
+        "Technology peer momentum is supportive."
       ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $5.22 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/SNAP"
-    },
-    {
-      "rank": 3,
-      "company": "PG&E",
-      "ticker": "PCG",
-      "exchange": "NYSE",
-      "currency": "USD",
-      "sector": "Utilities",
-      "currentPrice": 14.68,
-      "dataDate": "2026-12-02",
-      "entryReferenceZone": [
-        14.63,
-        14.73
-      ],
-      "targetRange": [
-        14.32,
-        15.08
-      ],
-      "weightedTarget": 14.74,
-      "impliedReturn": 0.4,
-      "setup": "Moderately positive",
-      "risk": "Balanced",
-      "confidence": "Medium",
-      "score": 0.89,
-      "metrics": {
-        "fiveDayMomentum": 3.2,
-        "twentyDayMomentum": 10.5,
-        "sixtyDayMomentum": -0.9,
-        "rsi14": 80,
-        "averageVolume": 23459342,
-        "volumeTrend": -29
-      },
-      "scenarios": [
-        {
-          "name": "Bear",
-          "probability": 25,
-          "target": 14.32,
-          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
-        },
-        {
-          "name": "Base",
-          "probability": 50,
-          "target": 14.78,
-          "logic": "Recent momentum and sector direction persist without a material expectation shock."
-        },
-        {
-          "name": "Bull",
-          "probability": 25,
-          "target": 15.08,
-          "logic": "Relative strength holds and price extends about one volatility band higher."
-        }
-      ],
-      "drivers": [
-        "Positive 20-day price momentum of 10.5%.",
-        "Cooling 20-day volume versus the prior month (-29%).",
-        "Utilities peer momentum is supportive."
-      ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $14.32 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/PCG"
-    },
-    {
-      "rank": 4,
-      "company": "Pinterest",
-      "ticker": "PINS",
-      "exchange": "NYSE",
-      "currency": "USD",
-      "sector": "Communication Services",
-      "currentPrice": 21.81,
-      "dataDate": "2026-12-02",
-      "entryReferenceZone": [
-        21.59,
-        22.02
-      ],
-      "targetRange": [
-        20.23,
-        23.57
-      ],
-      "weightedTarget": 22.1,
-      "impliedReturn": 1.3,
-      "setup": "Strong bullish setup",
-      "risk": "Elevated",
-      "confidence": "Medium",
-      "score": 1.02,
-      "metrics": {
-        "fiveDayMomentum": 17.9,
-        "twentyDayMomentum": 7.1,
-        "sixtyDayMomentum": 8.3,
-        "rsi14": 64,
-        "averageVolume": 12354982,
-        "volumeTrend": -17
-      },
-      "scenarios": [
-        {
-          "name": "Bear",
-          "probability": 25,
-          "target": 20.23,
-          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
-        },
-        {
-          "name": "Base",
-          "probability": 50,
-          "target": 22.29,
-          "logic": "Recent momentum and sector direction persist without a material expectation shock."
-        },
-        {
-          "name": "Bull",
-          "probability": 25,
-          "target": 23.57,
-          "logic": "Relative strength holds and price extends about one volatility band higher."
-        }
-      ],
-      "drivers": [
-        "Positive 20-day price momentum of 7.1%.",
-        "Cooling 20-day volume versus the prior month (-17%).",
-        "Communication Services peer momentum is supportive."
-      ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $20.23 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/PINS"
+      "pricedIn": "Expectations appear subdued versus the six-month range, leaving rebound room if momentum persists.",
+      "invalidation": "Failure to hold the $55.85 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/INTC"
     },
     {
       "rank": 5,
@@ -253,358 +253,358 @@
       "exchange": "NYSE",
       "currency": "USD",
       "sector": "Communication Services",
-      "currentPrice": 47.38,
-      "dataDate": "2026-12-02",
+      "currentPrice": 47.43,
+      "dataDate": "2026-12-03",
       "entryReferenceZone": [
-        47.28,
-        47.49
+        47.32,
+        47.54
       ],
       "targetRange": [
-        46.49,
-        48.34
+        46.53,
+        48.36
       ],
       "weightedTarget": 47.48,
-      "impliedReturn": 0.2,
-      "setup": "Moderately positive",
-      "risk": "Balanced",
-      "confidence": "Medium",
-      "score": 0.6,
-      "metrics": {
-        "fiveDayMomentum": 0.5,
-        "twentyDayMomentum": 4.7,
-        "sixtyDayMomentum": -6,
-        "rsi14": 59,
-        "averageVolume": 19593700,
-        "volumeTrend": -37
-      },
-      "scenarios": [
-        {
-          "name": "Bear",
-          "probability": 25,
-          "target": 46.49,
-          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
-        },
-        {
-          "name": "Base",
-          "probability": 50,
-          "target": 47.55,
-          "logic": "Recent momentum and sector direction persist without a material expectation shock."
-        },
-        {
-          "name": "Bull",
-          "probability": 25,
-          "target": 48.34,
-          "logic": "Relative strength holds and price extends about one volatility band higher."
-        }
-      ],
-      "drivers": [
-        "Positive 20-day price momentum of 4.7%.",
-        "Cooling 20-day volume versus the prior month (-37%).",
-        "Communication Services peer momentum is supportive."
-      ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $46.49 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/VZ"
-    },
-    {
-      "rank": 6,
-      "company": "Comcast",
-      "ticker": "CMCSA",
-      "exchange": "NASDAQ",
-      "currency": "USD",
-      "sector": "Communication Services",
-      "currentPrice": 25.48,
-      "dataDate": "2026-12-02",
-      "entryReferenceZone": [
-        25.38,
-        25.58
-      ],
-      "targetRange": [
-        24.72,
-        26.3
-      ],
-      "weightedTarget": 25.57,
-      "impliedReturn": 0.4,
-      "setup": "Moderately positive",
-      "risk": "Balanced",
-      "confidence": "Medium",
-      "score": 0.66,
-      "metrics": {
-        "fiveDayMomentum": 0.4,
-        "twentyDayMomentum": 7.6,
-        "sixtyDayMomentum": -3.2,
-        "rsi14": 55,
-        "averageVolume": 26017122,
-        "volumeTrend": -22
-      },
-      "scenarios": [
-        {
-          "name": "Bear",
-          "probability": 25,
-          "target": 24.72,
-          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
-        },
-        {
-          "name": "Base",
-          "probability": 50,
-          "target": 25.63,
-          "logic": "Recent momentum and sector direction persist without a material expectation shock."
-        },
-        {
-          "name": "Bull",
-          "probability": 25,
-          "target": 26.3,
-          "logic": "Relative strength holds and price extends about one volatility band higher."
-        }
-      ],
-      "drivers": [
-        "Positive 20-day price momentum of 7.6%.",
-        "Cooling 20-day volume versus the prior month (-22%).",
-        "Communication Services peer momentum is supportive."
-      ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $24.72 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/CMCSA"
-    },
-    {
-      "rank": 7,
-      "company": "HP",
-      "ticker": "HPQ",
-      "exchange": "NYSE",
-      "currency": "USD",
-      "sector": "Technology",
-      "currentPrice": 31.03,
-      "dataDate": "2026-12-02",
-      "entryReferenceZone": [
-        30.76,
-        31.3
-      ],
-      "targetRange": [
-        29.05,
-        33.21
-      ],
-      "weightedTarget": 31.36,
-      "impliedReturn": 1.1,
-      "setup": "Moderately positive",
-      "risk": "Elevated",
-      "confidence": "Medium",
-      "score": 0.92,
-      "metrics": {
-        "fiveDayMomentum": 11.1,
-        "twentyDayMomentum": 9.8,
-        "sixtyDayMomentum": -0.4,
-        "rsi14": 60,
-        "averageVolume": 14592850,
-        "volumeTrend": 12
-      },
-      "scenarios": [
-        {
-          "name": "Bear",
-          "probability": 25,
-          "target": 29.05,
-          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
-        },
-        {
-          "name": "Base",
-          "probability": 50,
-          "target": 31.59,
-          "logic": "Recent momentum and sector direction persist without a material expectation shock."
-        },
-        {
-          "name": "Bull",
-          "probability": 25,
-          "target": 33.21,
-          "logic": "Relative strength holds and price extends about one volatility band higher."
-        }
-      ],
-      "drivers": [
-        "Positive 20-day price momentum of 9.8%.",
-        "Rising 20-day volume versus the prior month (12%).",
-        "Technology peer momentum is a headwind."
-      ],
-      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
-      "invalidation": "Failure to hold the $29.05 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/HPQ"
-    },
-    {
-      "rank": 8,
-      "company": "AES",
-      "ticker": "AES",
-      "exchange": "NYSE",
-      "currency": "USD",
-      "sector": "Utilities",
-      "currentPrice": 15.04,
-      "dataDate": "2026-12-01",
-      "entryReferenceZone": [
-        15.03,
-        15.05
-      ],
-      "targetRange": [
-        14.76,
-        15.34
-      ],
-      "weightedTarget": 15.06,
       "impliedReturn": 0.1,
       "setup": "Moderately positive",
       "risk": "Balanced",
       "confidence": "Medium",
-      "score": 0.36,
+      "score": 0.32,
       "metrics": {
-        "fiveDayMomentum": 0.1,
-        "twentyDayMomentum": 0.9,
-        "sixtyDayMomentum": 1.7,
-        "rsi14": 88,
-        "averageVolume": 18060520,
-        "volumeTrend": 83
+        "fiveDayMomentum": 0.3,
+        "twentyDayMomentum": 2.7,
+        "sixtyDayMomentum": -4.6,
+        "rsi14": 58,
+        "averageVolume": 19542535,
+        "volumeTrend": -38
       },
       "scenarios": [
         {
           "name": "Bear",
           "probability": 25,
-          "target": 14.76,
+          "target": 46.53,
           "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
         },
         {
           "name": "Base",
           "probability": 50,
-          "target": 15.07,
+          "target": 47.52,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
           "name": "Bull",
           "probability": 25,
-          "target": 15.34,
+          "target": 48.36,
           "logic": "Relative strength holds and price extends about one volatility band higher."
         }
       ],
       "drivers": [
-        "Positive 20-day price momentum of 0.9%.",
-        "Rising 20-day volume versus the prior month (83%).",
+        "Positive 20-day price momentum of 2.7%.",
+        "Cooling 20-day volume versus the prior month (-38%).",
+        "Communication Services peer momentum is supportive."
+      ],
+      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
+      "invalidation": "Failure to hold the $46.53 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/VZ"
+    },
+    {
+      "rank": 6,
+      "company": "Exelon",
+      "ticker": "EXC",
+      "exchange": "NASDAQ",
+      "currency": "USD",
+      "sector": "Utilities",
+      "currentPrice": 46.26,
+      "dataDate": "2026-12-03",
+      "entryReferenceZone": [
+        46.16,
+        46.36
+      ],
+      "targetRange": [
+        45.39,
+        47.16
+      ],
+      "weightedTarget": 46.3,
+      "impliedReturn": 0.1,
+      "setup": "Neutral / unclear",
+      "risk": "Balanced",
+      "confidence": "Medium",
+      "score": 0.26,
+      "metrics": {
+        "fiveDayMomentum": -0.5,
+        "twentyDayMomentum": 0,
+        "sixtyDayMomentum": 5.9,
+        "rsi14": 57,
+        "averageVolume": 8038776,
+        "volumeTrend": 1
+      },
+      "scenarios": [
+        {
+          "name": "Bear",
+          "probability": 25,
+          "target": 45.39,
+          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
+        },
+        {
+          "name": "Base",
+          "probability": 50,
+          "target": 46.33,
+          "logic": "Recent momentum and sector direction persist without a material expectation shock."
+        },
+        {
+          "name": "Bull",
+          "probability": 25,
+          "target": 47.16,
+          "logic": "Relative strength holds and price extends about one volatility band higher."
+        }
+      ],
+      "drivers": [
+        "Positive 20-day price momentum of 0%.",
+        "Rising 20-day volume versus the prior month (1%).",
         "Utilities peer momentum is supportive."
       ],
       "pricedIn": "Positive momentum is already partly reflected near the upper end of its six-month range.",
-      "invalidation": "Failure to hold the $14.76 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/AES"
+      "invalidation": "Failure to hold the $45.39 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/EXC"
+    },
+    {
+      "rank": 7,
+      "company": "CVS Health",
+      "ticker": "CVS",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "sector": "Health Care",
+      "currentPrice": 85.31,
+      "dataDate": "2026-12-03",
+      "entryReferenceZone": [
+        84.56,
+        86.06
+      ],
+      "targetRange": [
+        79.84,
+        91.28
+      ],
+      "weightedTarget": 86.11,
+      "impliedReturn": 0.9,
+      "setup": "Moderately positive",
+      "risk": "Elevated",
+      "confidence": "Medium",
+      "score": 0.81,
+      "metrics": {
+        "fiveDayMomentum": 5.2,
+        "twentyDayMomentum": 6.7,
+        "sixtyDayMomentum": -10.6,
+        "rsi14": 39,
+        "averageVolume": 12375969,
+        "volumeTrend": 24
+      },
+      "scenarios": [
+        {
+          "name": "Bear",
+          "probability": 25,
+          "target": 79.84,
+          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
+        },
+        {
+          "name": "Base",
+          "probability": 50,
+          "target": 86.65,
+          "logic": "Recent momentum and sector direction persist without a material expectation shock."
+        },
+        {
+          "name": "Bull",
+          "probability": 25,
+          "target": 91.28,
+          "logic": "Relative strength holds and price extends about one volatility band higher."
+        }
+      ],
+      "drivers": [
+        "Positive 20-day price momentum of 6.7%.",
+        "Rising 20-day volume versus the prior month (24%).",
+        "Health Care peer momentum is a headwind."
+      ],
+      "pricedIn": "Expectations appear subdued versus the six-month range, leaving rebound room if momentum persists.",
+      "invalidation": "Failure to hold the $79.84 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/CVS"
+    },
+    {
+      "rank": 8,
+      "company": "Coca-Cola",
+      "ticker": "KO",
+      "exchange": "NYSE",
+      "currency": "USD",
+      "sector": "Consumer Staples",
+      "currentPrice": 94.85,
+      "dataDate": "2026-12-03",
+      "entryReferenceZone": [
+        94.6,
+        95.1
+      ],
+      "targetRange": [
+        92.98,
+        96.68
+      ],
+      "weightedTarget": 94.78,
+      "impliedReturn": -0.1,
+      "setup": "Neutral / unclear",
+      "risk": "Balanced",
+      "confidence": "Medium",
+      "score": -0.2,
+      "metrics": {
+        "fiveDayMomentum": -2.8,
+        "twentyDayMomentum": -1,
+        "sixtyDayMomentum": 8.3,
+        "rsi14": 41,
+        "averageVolume": 20570909,
+        "volumeTrend": 18
+      },
+      "scenarios": [
+        {
+          "name": "Bear",
+          "probability": 25,
+          "target": 92.98,
+          "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
+        },
+        {
+          "name": "Base",
+          "probability": 50,
+          "target": 94.74,
+          "logic": "Recent momentum and sector direction persist without a material expectation shock."
+        },
+        {
+          "name": "Bull",
+          "probability": 25,
+          "target": 96.68,
+          "logic": "Relative strength holds and price extends about one volatility band higher."
+        }
+      ],
+      "drivers": [
+        "Negative 20-day price momentum of -1%.",
+        "Rising 20-day volume versus the prior month (18%).",
+        "Consumer Staples peer momentum is a headwind."
+      ],
+      "pricedIn": "Positive momentum is already partly reflected near the upper end of its six-month range.",
+      "invalidation": "A close below $93.74 on heavier volume would weaken the setup.",
+      "sourceUrl": "https://finance.yahoo.com/quote/KO"
     },
     {
       "rank": 9,
-      "company": "Cisco Systems",
-      "ticker": "CSCO",
-      "exchange": "NASDAQ",
+      "company": "Pinterest",
+      "ticker": "PINS",
+      "exchange": "NYSE",
       "currency": "USD",
-      "sector": "Technology",
-      "currentPrice": 101.59,
-      "dataDate": "2026-12-02",
+      "sector": "Communication Services",
+      "currentPrice": 21.53,
+      "dataDate": "2026-12-03",
       "entryReferenceZone": [
-        100.72,
-        102.46
+        21.32,
+        21.74
       ],
       "targetRange": [
-        95.25,
-        108.55
+        19.98,
+        23.22
       ],
-      "weightedTarget": 102.56,
+      "weightedTarget": 21.75,
       "impliedReturn": 1,
       "setup": "Moderately positive",
       "risk": "Elevated",
       "confidence": "Medium",
-      "score": 0.85,
+      "score": 0.78,
       "metrics": {
-        "fiveDayMomentum": 8.1,
-        "twentyDayMomentum": -1.3,
-        "sixtyDayMomentum": -6.9,
-        "rsi14": 51,
-        "averageVolume": 23020949,
-        "volumeTrend": 43
+        "fiveDayMomentum": 9.2,
+        "twentyDayMomentum": 1.5,
+        "sixtyDayMomentum": 17.8,
+        "rsi14": 64,
+        "averageVolume": 12943445,
+        "volumeTrend": -13
       },
       "scenarios": [
         {
           "name": "Bear",
           "probability": 25,
-          "target": 95.25,
+          "target": 19.98,
           "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
         },
         {
           "name": "Base",
           "probability": 50,
-          "target": 103.23,
+          "target": 21.9,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
           "name": "Bull",
           "probability": 25,
-          "target": 108.55,
+          "target": 23.22,
           "logic": "Relative strength holds and price extends about one volatility band higher."
         }
       ],
       "drivers": [
-        "Negative 20-day price momentum of -1.3%.",
-        "Rising 20-day volume versus the prior month (43%).",
-        "Technology peer momentum is a headwind."
+        "Positive 20-day price momentum of 1.5%.",
+        "Cooling 20-day volume versus the prior month (-13%).",
+        "Communication Services peer momentum is supportive."
       ],
-      "pricedIn": "Expectations appear subdued versus the six-month range, leaving rebound room if momentum persists.",
-      "invalidation": "Failure to hold the $95.25 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/CSCO"
+      "pricedIn": "Price sits mid-range, suggesting neither an obvious momentum premium nor a deep expectation discount.",
+      "invalidation": "Failure to hold the $19.98 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/PINS"
     },
     {
       "rank": 10,
-      "company": "Dropbox",
-      "ticker": "DBX",
+      "company": "ON Semiconductor",
+      "ticker": "ON",
       "exchange": "NASDAQ",
       "currency": "USD",
       "sector": "Technology",
-      "currentPrice": 37.47,
-      "dataDate": "2026-12-02",
+      "currentPrice": 71.55,
+      "dataDate": "2026-12-03",
       "entryReferenceZone": [
-        37.23,
-        37.71
+        70.58,
+        72.52
       ],
       "targetRange": [
-        35.73,
-        39.37
+        64.51,
+        79.26
       ],
-      "weightedTarget": 37.74,
-      "impliedReturn": 0.7,
+      "weightedTarget": 72.61,
+      "impliedReturn": 1.5,
       "setup": "Moderately positive",
-      "risk": "Elevated",
-      "confidence": "Medium",
-      "score": 0.85,
+      "risk": "High",
+      "confidence": "Low",
+      "score": 0.83,
       "metrics": {
-        "fiveDayMomentum": 2.5,
-        "twentyDayMomentum": 7.2,
-        "sixtyDayMomentum": 10.8,
-        "rsi14": 74,
-        "averageVolume": 6178943,
-        "volumeTrend": 113
+        "fiveDayMomentum": 14.5,
+        "twentyDayMomentum": 0.4,
+        "sixtyDayMomentum": 0.8,
+        "rsi14": 47,
+        "averageVolume": 10628906,
+        "volumeTrend": 2
       },
       "scenarios": [
         {
           "name": "Bear",
           "probability": 25,
-          "target": 35.73,
+          "target": 64.51,
           "logic": "Momentum fails and the stock moves roughly one horizon-adjusted volatility band lower."
         },
         {
           "name": "Base",
           "probability": 50,
-          "target": 37.92,
+          "target": 73.34,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
           "name": "Bull",
           "probability": 25,
-          "target": 39.37,
+          "target": 79.26,
           "logic": "Relative strength holds and price extends about one volatility band higher."
         }
       ],
       "drivers": [
-        "Positive 20-day price momentum of 7.2%.",
-        "Rising 20-day volume versus the prior month (113%).",
-        "Technology peer momentum is a headwind."
+        "Positive 20-day price momentum of 0.4%.",
+        "Rising 20-day volume versus the prior month (2%).",
+        "Technology peer momentum is supportive."
       ],
-      "pricedIn": "Positive momentum is already partly reflected near the upper end of its six-month range.",
-      "invalidation": "Failure to hold the $35.73 bear-case level would invalidate the near-term range.",
-      "sourceUrl": "https://finance.yahoo.com/quote/DBX"
+      "pricedIn": "Expectations appear subdued versus the six-month range, leaving rebound room if momentum persists.",
+      "invalidation": "Failure to hold the $64.51 bear-case level would invalidate the near-term range.",
+      "sourceUrl": "https://finance.yahoo.com/quote/ON"
     }
   ]
 }
