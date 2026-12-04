@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:31:59.259Z",
+  "generatedAt": "2026-12-04T11:02:28.731Z",
   "dataDate": "2026-12-03",
   "horizon": "1–5 trading days",
   "universe": "59 pre-screened liquid U.S. listings; $2–$120 price; 20-day average volume of at least 500,000 shares",
@@ -34,7 +34,7 @@
         "twentyDayMomentum": 5.3,
         "sixtyDayMomentum": -0.3,
         "rsi14": 59,
-        "averageVolume": 23821454,
+        "averageVolume": 23919690,
         "volumeTrend": 43
       },
       "scenarios": [
@@ -94,7 +94,7 @@
         "twentyDayMomentum": 9.3,
         "sixtyDayMomentum": 3.2,
         "rsi14": 84,
-        "averageVolume": 24831126,
+        "averageVolume": 24832970,
         "volumeTrend": -24
       },
       "scenarios": [
@@ -154,7 +154,7 @@
         "twentyDayMomentum": 4.9,
         "sixtyDayMomentum": -9,
         "rsi14": 62,
-        "averageVolume": 42941396,
+        "averageVolume": 42943365,
         "volumeTrend": -27
       },
       "scenarios": [
@@ -214,7 +214,7 @@
         "twentyDayMomentum": 8.2,
         "sixtyDayMomentum": -40.6,
         "rsi14": 52,
-        "averageVolume": 128494347,
+        "averageVolume": 128542575,
         "volumeTrend": -2
       },
       "scenarios": [
@@ -274,7 +274,7 @@
         "twentyDayMomentum": 2.7,
         "sixtyDayMomentum": -4.6,
         "rsi14": 58,
-        "averageVolume": 19542535,
+        "averageVolume": 19554430,
         "volumeTrend": -38
       },
       "scenarios": [
@@ -334,7 +334,7 @@
         "twentyDayMomentum": 0,
         "sixtyDayMomentum": 5.9,
         "rsi14": 57,
-        "averageVolume": 8038776,
+        "averageVolume": 8046660,
         "volumeTrend": 1
       },
       "scenarios": [
@@ -394,8 +394,8 @@
         "twentyDayMomentum": 6.7,
         "sixtyDayMomentum": -10.6,
         "rsi14": 39,
-        "averageVolume": 12375969,
-        "volumeTrend": 24
+        "averageVolume": 12483090,
+        "volumeTrend": 25
       },
       "scenarios": [
         {
@@ -407,7 +407,7 @@
         {
           "name": "Base",
           "probability": 50,
-          "target": 86.65,
+          "target": 86.66,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
@@ -419,7 +419,7 @@
       ],
       "drivers": [
         "Positive 20-day price momentum of 6.7%.",
-        "Rising 20-day volume versus the prior month (24%).",
+        "Rising 20-day volume versus the prior month (25%).",
         "Health Care peer momentum is a headwind."
       ],
       "pricedIn": "Expectations appear subdued versus the six-month range, leaving rebound room if momentum persists.",
@@ -454,7 +454,7 @@
         "twentyDayMomentum": -1,
         "sixtyDayMomentum": 8.3,
         "rsi14": 41,
-        "averageVolume": 20570909,
+        "averageVolume": 20582980,
         "volumeTrend": 18
       },
       "scenarios": [
@@ -514,7 +514,7 @@
         "twentyDayMomentum": 1.5,
         "sixtyDayMomentum": 17.8,
         "rsi14": 64,
-        "averageVolume": 12943445,
+        "averageVolume": 12944565,
         "volumeTrend": -13
       },
       "scenarios": [
@@ -568,13 +568,13 @@
       "setup": "Moderately positive",
       "risk": "High",
       "confidence": "Low",
-      "score": 0.83,
+      "score": 0.84,
       "metrics": {
         "fiveDayMomentum": 14.5,
         "twentyDayMomentum": 0.4,
         "sixtyDayMomentum": 0.8,
         "rsi14": 47,
-        "averageVolume": 10628906,
+        "averageVolume": 10654165,
         "volumeTrend": 2
       },
       "scenarios": [
