@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:19:10.745Z",
+  "generatedAt": "2026-12-23T02:16:19.663Z",
   "dataDate": "2026-12-21",
   "horizon": "1–5 trading days",
   "universe": "59 pre-screened liquid U.S. listings; $2–$120 price; 20-day average volume of at least 500,000 shares",
@@ -94,7 +94,7 @@
         "twentyDayMomentum": 11.9,
         "sixtyDayMomentum": -1.7,
         "rsi14": 52,
-        "averageVolume": 59288025,
+        "averageVolume": 59288875,
         "volumeTrend": 33
       },
       "scenarios": [
@@ -154,7 +154,7 @@
         "twentyDayMomentum": 34.2,
         "sixtyDayMomentum": -10.4,
         "rsi14": 62,
-        "averageVolume": 33004535,
+        "averageVolume": 33008430,
         "volumeTrend": -3
       },
       "scenarios": [
@@ -214,7 +214,7 @@
         "twentyDayMomentum": 12.2,
         "sixtyDayMomentum": -23.2,
         "rsi14": 53,
-        "averageVolume": 58828340,
+        "averageVolume": 58831125,
         "volumeTrend": 37
       },
       "scenarios": [
@@ -274,7 +274,7 @@
         "twentyDayMomentum": 16.2,
         "sixtyDayMomentum": 10.6,
         "rsi14": 61,
-        "averageVolume": 10552835,
+        "averageVolume": 10569885,
         "volumeTrend": 41
       },
       "scenarios": [
@@ -394,7 +394,7 @@
         "twentyDayMomentum": 5.6,
         "sixtyDayMomentum": -7.1,
         "rsi14": 63,
-        "averageVolume": 48623455,
+        "averageVolume": 48633760,
         "volumeTrend": 6
       },
       "scenarios": [
@@ -407,7 +407,7 @@
         {
           "name": "Base",
           "probability": 50,
-          "target": 23.76,
+          "target": 23.77,
           "logic": "Recent momentum and sector direction persist without a material expectation shock."
         },
         {
@@ -454,7 +454,7 @@
         "twentyDayMomentum": 16.9,
         "sixtyDayMomentum": 39.7,
         "rsi14": 57,
-        "averageVolume": 19416350,
+        "averageVolume": 19416950,
         "volumeTrend": 5
       },
       "scenarios": [
